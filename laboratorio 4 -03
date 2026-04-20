@@ -1,0 +1,29 @@
+using UnityEngine;
+
+public class NewMonoBehaviourScript1 : MonoBehaviour
+{
+    public int vidaActual = 50;
+    public int dañoRecibido = 20;
+    void Start()
+    {
+        int vidaRestante = vidaActual - dañoRecibido;
+        if (vidaRestante > 30)
+        {
+            print("Jugador estable");
+        }
+        else if (vidaRestante >= 1 && vidaRestante <= 30)
+        {
+            print("Jugador en peligro");
+        }
+        else
+        {
+            print("Game Over");
+        }
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        
+    }
+}
