@@ -1,0 +1,26 @@
+using UnityEditor.Experimental.GraphView;
+using UnityEngine;
+
+public class CofreEspecial : MonoBehaviour
+{
+    public bool tienellave = true;
+    public bool espacioDisponible = true;
+    void Start()
+    {
+        bool puedeAbrir = tienellave && espacioDisponible;
+   if (puedeAbrir) 
+        {
+            print("Cofre abierto");
+        }
+        else
+        {
+            print("No puede abrir el cofre");
+        }
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        
+    }
+}
