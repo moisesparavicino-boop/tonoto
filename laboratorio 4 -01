@@ -1,0 +1,20 @@
+using JetBrains.Annotations;
+using UnityEngine;
+
+public class NewMonoBehaviourScript : MonoBehaviour
+{
+    public int energiaactual = 100;
+    public int costoHabilidad = 20;
+
+    void Start()
+    {
+        int energiaRestante = energiaRestante = energiaactual - costoHabilidad;
+        Debug.Log("Energia restante: " + energiaRestante);
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        
+    }
+}
