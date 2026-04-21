@@ -8,7 +8,7 @@ public class NewMonoBehaviourScript : MonoBehaviour
 
     void Start()
     {
-        int energiaRestante = energiaRestante = energiaactual - costoHabilidad;
+        int energiaRestante = energiaactual - costoHabilidad;
         Debug.Log("Energia restante: " + energiaRestante);
     }
 
